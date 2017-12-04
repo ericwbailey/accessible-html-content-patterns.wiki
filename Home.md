@@ -1,4 +1,4 @@
-# Accessibility Testing Warnings and Errors
+# Accessibility Testing Errors and Warnings
 
 ## Lighthouse Audit
 | Error | Reasoning |
