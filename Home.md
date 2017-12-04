@@ -10,10 +10,11 @@
 ## aXe
 | Error | Reasoning |
 | :---- | :-------- |
-| Documents must have `<title>` element to aid in navigation | This error is generated from the `about:blank` page in the `<iframe>` example. |
-| `<html> `element must have a valid lang attribute | This error is generated from the `about:blank` page in the `<iframe>` example. |
-| `<ul>` and `<ol>` must only directly contain `<li>`, `<script>` or `<template>` elements | Nested lists are valid markup. |
+| `<html>` element must have a lang attribute | This error is generated from the `about:blank` page in the `<iframe>` example. |
+| Links must have discernible text | Ensure that styled HTML guarantees this. |
+| `<ul>` and `<ol>` must only directly contain `<li>`, `<script>` or `<template>` elements | Nested lists are [valid markup](https://developer.mozilla.org/en-US/docs/Learn/HTML/Introduction_to_HTML/HTML_text_fundamentals#Nesting_lists). |
 | `<video>` elements must have an audio description track | This error won't apply when the provided `track` attribute is linked to a valid subtitle file. |
+| Elements must have sufficient color contrast | Ensure that styled HTML guarantees this. |
 
 ## WAVE
 | Error | Reasoning |
